@@ -67,7 +67,7 @@ export const AboutSection: React.FC = () => {
             ['User Input', 'Enter patient values'],
             ['Processing', 'Train and scale models'],
             ['Result', 'View risk and probability'],
-            ['Useful Action', 'Compare and learn']
+            ['Useful Action', 'Compare and learn'],
           ].map(([title, text], index) => (
             <React.Fragment key={title}>
               <div className="rounded-xl bg-slate-50 border border-slate-100 p-4">
